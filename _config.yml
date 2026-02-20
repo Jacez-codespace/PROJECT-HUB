@@ -1,9 +1,11 @@
 title: "Russell Gomez — Engineering Portfolio"
 description: "AI/Automation Engineer • AV Systems • Workflow Architect"
 
-# Force Jekyll to NOT load Minima or GitHub Pages defaults
 markdown: kramdown
+
 theme: null
+github:
+  theme: null
 plugins: []
 exclude:
   - minima
@@ -19,12 +21,10 @@ nav:
   - name: "Hire Me"
     link: "/hire-me.html"
 
-# Include folders
 include:
   - public-projects
   - private-projects
   - assets
 
-# Markdown options
 kramdown:
   input: GFM
