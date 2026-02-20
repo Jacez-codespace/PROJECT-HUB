@@ -5,24 +5,13 @@ theme: jekyll-theme-minimal
 logo: /assets/profile.png
 show_downloads: false
 
-# Enable custom CSS
-plugins:
-  - jekyll-seo-tag
-
-# Navigation (sidebar + top nav)
 navigation:
   - title: Home
     url: /
-  - title: Public Projects
-    url: /public-projects/noslarai.html
-  - title: Private Projects
-    url: /private-projects/av-controller.html
+  - title: Projects
+    url: /projects.html
   - title: Hire Me
     url: /hire-me.html
 
-# Custom colors
-colors:
-  background: "#0d1117"
-  text: "#e6edf3"
-  accent: "#58a6ff"
-  border: "#30363d"
+plugins:
+  - jekyll-seo-tag
