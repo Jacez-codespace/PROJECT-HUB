@@ -14,8 +14,6 @@ nav:
     link: "/projects.html"
   - name: "Hire Me"
     link: "/hire-me.html"
-  - name: "Resume"
-    link: "/resume.html"
 
 # Include folders
 include:
