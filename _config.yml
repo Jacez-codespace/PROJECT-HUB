@@ -4,7 +4,7 @@ baseurl: ""
 url: "https://YOUR_GITHUB_USERNAME.github.io"
 
 markdown: kramdown
-theme: minima
+theme: null
 
 # Navigation links
 nav:
