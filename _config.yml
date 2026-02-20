@@ -1,21 +1,11 @@
 title: "Russell Gomez — Engineering Toolkit"
 description: "AI Automation, Portable Tooling, and Operator-Grade Engineering Systems"
 baseurl: ""
-url: "https://yourusername.github.io"
+url: "https://jacez-codespace.github.io"
 
 markdown: kramdown
 theme: null
 
-# Navigation (used by your layout)
-nav:
-  - name: "Home"
-    link: "/"
-  - name: "Projects"
-    link: "/projects.html"
-  - name: "Hire Me"
-    link: "/hire-me.html"
-
-# Collections for clean grouping
 collections:
   industries:
     output: true
@@ -24,7 +14,6 @@ collections:
     output: true
     permalink: /toolkit/:name/
 
-# Defaults for collections
 defaults:
   - scope:
       path: ""
