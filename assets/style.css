@@ -102,6 +102,7 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
 /* ------------------------------------------------------ */
 /* PROJECT SUMMARY CARD — CLEAN, UNIFIED, MULTI-MODE */
 /* ------------------------------------------------------ */
@@ -131,7 +132,7 @@ html {
   opacity: 1;
 }
 
-/* SIDEBAR MODE (after scroll or click-away) */
+/* SIDEBAR MODE */
 .project-summary-card.sidebar {
   position: fixed;
   left: 20px;
@@ -141,19 +142,19 @@ html {
   padding: 12px 14px;
   border-radius: 10px;
   transform: scale(0.95);
-  opacity: 0.35; /* auto-hide baseline */
+  opacity: 0.35;
   transition: opacity 0.25s ease, transform 0.25s ease;
   animation: sidebarSlideIn 0.35s ease-out;
 }
 
-/* NAV-ACTIVE MODE (user clicks inside card) */
+/* NAV-ACTIVE MODE */
 .project-summary-card.nav-active {
   width: 260px;
   transform: scale(1);
   opacity: 1;
 }
 
-/* Hover expand effect */
+/* Hover expand */
 .project-summary-card.sidebar:hover {
   transform: scale(1) !important;
   opacity: 1 !important;
@@ -231,5 +232,38 @@ html {
   text-decoration: none;
 }
 .psc-body a:hover {
-  text-decoration: underline;
+  color: #9cd2ff;
+}
+
+/* ========================================================= */
+/* NEW FEATURES: ACTIVE SECTION, RETURN BUTTON, ETC.         */
+/* ========================================================= */
+
+/* Active section highlight */
+.project-summary-card a.active-section {
+  color: #9cd2ff;
+  font-weight: 600;
+}
+
+/* Return to top button */
+.return-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.25s ease;
+  color: #58a6ff;
+  font-size: 1.2rem;
+  z-index: 20;
+}
+
+.return-top.visible {
+  opacity: 1;
+  transform: translateY(0);
 }

@@ -3,15 +3,12 @@ layout: default
 title: Projects
 ---
 
-<link rel="stylesheet" href="/assets/style.css">
+# Projects
 
-# 📂 Full Project Index
+A curated set of engineering tools, automation systems, and operator‑grade utilities.
 
-## 🔓 Public Repositories
-- [NoslarAI](/public-projects/noslarai.html)
-- [Launcher](/public-projects/launcher.html)
-
-## 🔒 Private / Unlisted Projects
-- [AV Switching Controller](/private-projects/av-controller.html)
-- [Dataset Tools](/private-projects/dataset-tools.html)
-- [Machine-Code Handlers](/private-projects/machine-code.html)
+## Toolkit Components
+- [Portable Launcher](/toolkit/portable-launcher/)
+- [Dataset Automation Suite](/toolkit/dataset-suite/)
+- [Routing Tools](/toolkit/routing-tools/)
+- [Diagnostics](/toolkit/diagnostics/)

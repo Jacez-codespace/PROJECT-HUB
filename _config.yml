@@ -1,18 +1,12 @@
-title: "Russell Gomez – Engineering Portfolio"
-description: "AI/Automation Engineer • AV Systems • Workflow Architect"
+title: "Russell Gomez — Engineering Toolkit"
+description: "AI Automation, Portable Tooling, and Operator-Grade Engineering Systems"
+baseurl: ""
+url: "https://yourusername.github.io"
 
 markdown: kramdown
-
 theme: null
-github:
-  theme: null
-plugins: []
-exclude:
-  - minima
 
-baseurl: ""
-url: "https://jacez-codespace.github.io"
-
+# Navigation (used by your layout)
 nav:
   - name: "Home"
     link: "/"
@@ -21,10 +15,25 @@ nav:
   - name: "Hire Me"
     link: "/hire-me.html"
 
-include:
-  - public-projects
-  - private-projects
-  - assets
+# Collections for clean grouping
+collections:
+  industries:
+    output: true
+    permalink: /industries/:name/
+  toolkit:
+    output: true
+    permalink: /toolkit/:name/
 
-kramdown:
-  input: GFM
+# Defaults for collections
+defaults:
+  - scope:
+      path: ""
+      type: industries
+    values:
+      layout: default
+
+  - scope:
+      path: ""
+      type: toolkit
+    values:
+      layout: default

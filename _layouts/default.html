@@ -2,26 +2,133 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>{{ page.title }} | {{ site.title }}</title>
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <title>{{ page.title }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="/assets/style.css">
 </head>
 
 <body>
 
+  <!-- Global Navigation -->
   <nav class="nav-bar">
-    {% for item in site.nav %}
-      <a href="{{ item.link | relative_url }}">{{ item.name }}</a>
-    {% endfor %}
+    <a href="/">Home</a>
+    <a href="/projects.html">Projects</a>
+    <a href="/hire-me.html">Hire Me</a>
   </nav>
 
-  <main class="content">
+  <!-- Main Content Wrapper -->
+  <div class="content">
     {{ content }}
-  </main>
+  </div>
 
+  <!-- Global Footer -->
   <footer class="footer">
-    <p>Built with ❤️ by Russell — AI/Automation Engineer</p>
+    <p>© {{ site.time | date: "%Y" }} Russell Gomez — Engineering Toolkit</p>
   </footer>
+
+  <!-- ========================================================= -->
+  <!-- GLOBAL SCRIPT: CARD MODES + ANIMATIONS + NEW FEATURES     -->
+  <!-- ========================================================= -->
+
+  <script>
+  const card = document.querySelector(".project-summary-card");
+
+  if (card) {
+
+    /* INITIAL MODE */
+    card.classList.add("initial");
+
+    /* SIDEBAR MODE ON SCROLL */
+    document.addEventListener("scroll", () => {
+      if (window.scrollY > 120) {
+        card.classList.remove("initial");
+        card.classList.remove("nav-active");
+        card.classList.add("sidebar");
+      }
+    });
+
+    /* NAV-ACTIVE MODE ON CLICK */
+    card.addEventListener("click", (e) => {
+      if (e.target.tagName === "A" || e.target.closest(".psc-body")) {
+        card.classList.remove("initial");
+        card.classList.add("sidebar");
+        card.classList.add("nav-active");
+      }
+    });
+
+    /* CLICK OUTSIDE → COLLAPSE NAV MODE */
+    document.addEventListener("click", (e) => {
+      if (!card.contains(e.target)) {
+        card.classList.remove("nav-active");
+      }
+    });
+
+    /* PEEK ANIMATION ON SCROLL UP */
+    let lastScrollY = window.scrollY;
+
+    document.addEventListener("scroll", () => {
+      const currentY = window.scrollY;
+
+      if (currentY < lastScrollY && card.classList.contains("sidebar")) {
+        card.classList.add("peek");
+        setTimeout(() => card.classList.remove("peek"), 300);
+      }
+
+      lastScrollY = currentY;
+    });
+
+    /* ACTIVE SECTION TRACKING */
+    const sections = document.querySelectorAll("h2[id], h3[id]");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const id = entry.target.getAttribute("id");
+        const link = card.querySelector(`a[href="#${id}"]`);
+        if (link) {
+          if (entry.isIntersecting) {
+            link.classList.add("active-section");
+          } else {
+            link.classList.remove("active-section");
+          }
+        }
+      });
+    }, { threshold: 0.4 });
+
+    sections.forEach(sec => observer.observe(sec));
+
+    /* SCROLL MEMORY */
+    const pageKey = "scroll-" + window.location.pathname;
+
+    window.addEventListener("beforeunload", () => {
+      localStorage.setItem(pageKey, window.scrollY);
+    });
+
+    window.addEventListener("load", () => {
+      const saved = localStorage.getItem(pageKey);
+      if (saved) window.scrollTo(0, parseInt(saved));
+    });
+
+    /* RETURN TO TOP BUTTON */
+    const topBtn = document.createElement("div");
+    topBtn.className = "return-top";
+    topBtn.innerHTML = "↑";
+    document.body.appendChild(topBtn);
+
+    topBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        topBtn.classList.add("visible");
+      } else {
+        topBtn.classList.remove("visible");
+      }
+    });
+
+  }
+  </script>
 
 </body>
 </html>
