@@ -1,12 +1,16 @@
 title: "Russell Gomez — Engineering Portfolio"
 description: "AI/Automation Engineer • AV Systems • Workflow Architect"
+
+# Force Jekyll to NOT load Minima or GitHub Pages defaults
+markdown: kramdown
+theme: null
+plugins: []
+exclude:
+  - minima
+
 baseurl: ""
 url: "https://YOUR_GITHUB_USERNAME.github.io"
 
-markdown: kramdown
-theme: null
-
-# Navigation links
 nav:
   - name: "Home"
     link: "/"
