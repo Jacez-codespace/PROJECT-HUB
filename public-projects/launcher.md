@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # NoslarAI Launcher
 
 The Launcher is a portable command-line interface that unifies all tools in the NoslarAI ecosystem.  

@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 # NoslarAI
 
 NoslarAI is a modular AI/automation toolkit designed for technicians, engineers, and operators who need a portable, self-contained assistant.  

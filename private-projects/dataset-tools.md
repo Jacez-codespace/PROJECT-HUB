@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 # Dataset Tools (Private)
 
 Internal automation utilities used to maintain dataset quality for NoslarAI.  

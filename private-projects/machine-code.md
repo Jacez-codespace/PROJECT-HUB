@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # Machine-Code Handlers (Private)
 
 Low-level execution logic responsible for secure routing, device control, and update protocols.  

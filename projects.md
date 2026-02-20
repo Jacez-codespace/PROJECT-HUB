@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 <link rel="stylesheet" href="/assets/style.css">
 
 # 📂 Full Project Index

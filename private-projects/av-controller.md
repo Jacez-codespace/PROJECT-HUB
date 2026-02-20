@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 # AV Switching Controller (Private)
 
 A modular AV control system designed for real-world operator workflows.  

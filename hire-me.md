@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 # Hire Me
 
 I’m an AI/Automation engineer and AV systems builder based in Houston, TX.  

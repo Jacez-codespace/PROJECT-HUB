@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # AV Tools (Public)
 
 A collection of small utilities and helpers used in AV engineering workflows.  
