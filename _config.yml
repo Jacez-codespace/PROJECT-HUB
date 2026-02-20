@@ -1,4 +1,4 @@
-title: "Russell Gomez — Engineering Portfolio"
+title: "Russell Gomez – Engineering Portfolio"
 description: "AI/Automation Engineer • AV Systems • Workflow Architect"
 
 markdown: kramdown
@@ -11,7 +11,7 @@ exclude:
   - minima
 
 baseurl: ""
-url: "https://YOUR_GITHUB_USERNAME.github.io"
+url: "https://jacez-codespace.github.io"
 
 nav:
   - name: "Home"
