@@ -3,18 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <title>{{ page.title }} | {{ site.title }}</title>
-  <link rel="stylesheet" href="/assets/style.css">
+
+  <!-- Load your custom CSS -->
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+
+  <!-- SEO tags -->
+  {% seo %}
 </head>
 
 <body>
 
+  <!-- Navigation -->
   <nav class="nav-bar">
-    <a href="/">Home</a>
-    <a href="/projects.html">Projects</a>
-    <a href="/hire-me.html">Hire Me</a>
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/projects.html' | relative_url }}">Projects</a>
+    <a href="{{ '/hire-me.html' | relative_url }}">Hire Me</a>
   </nav>
 
-  <main class="content">
+  <!-- Page content with transitions -->
+  <main class="content page-transition">
     {{ content }}
   </main>
 
