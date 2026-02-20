@@ -102,31 +102,85 @@ body {
 html {
   scroll-behavior: smooth;
 }
-
 /* ------------------------------------------------------ */
-/* PROJECT SUMMARY CARD — CLEAN, UNIFIED, COMPACT VERSION */
+/* PROJECT SUMMARY CARD — CLEAN, UNIFIED, MULTI-MODE */
 /* ------------------------------------------------------ */
 
 .project-summary-card {
   background: #0d1117;
   border: 1px solid #30363d;
   border-radius: 10px;
-  padding: 10px 14px;        /* compact padding */
-  margin: 0 auto 24px;       /* centered + compact spacing */
-  max-width: 520px;          /* prevents full-width stretching */
+  padding: 10px 14px;
+  margin: 0 auto 24px;
+  max-width: 520px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
   position: sticky;
   top: 20px;
   z-index: 5;
+  transition: all 0.25s ease;
+}
 
-  /* unified transitions */
+/* INITIAL full-size card (first load) */
+.project-summary-card.initial {
+  max-width: 900px;
+  padding: 22px 26px;
+  margin: 0 auto 32px;
+  position: relative;
+  top: 0;
+  transform: none;
+  opacity: 1;
+}
+
+/* SIDEBAR MODE (after scroll or click-away) */
+.project-summary-card.sidebar {
+  position: fixed;
+  left: 20px;
+  top: 100px;
+  width: 240px;
+  max-width: 240px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  transform: scale(0.95);
+  opacity: 0.35; /* auto-hide baseline */
   transition: opacity 0.25s ease, transform 0.25s ease;
+  animation: sidebarSlideIn 0.35s ease-out;
+}
+
+/* NAV-ACTIVE MODE (user clicks inside card) */
+.project-summary-card.nav-active {
+  width: 260px;
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* Hover expand effect */
+.project-summary-card.sidebar:hover {
+  transform: scale(1) !important;
+  opacity: 1 !important;
+}
+
+/* Peek animation */
+.project-summary-card.peek {
+  transform: translateX(4px) scale(0.97);
+  opacity: 0.95;
+}
+
+/* Slide-in animation */
+@keyframes sidebarSlideIn {
+  from {
+    transform: translateX(-20px) scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0) scale(0.95);
+    opacity: 0.35;
+  }
 }
 
 /* Title */
 .psc-header h1 {
   margin: 0 0 4px 0;
-  font-size: 1.15rem;        /* compact */
+  font-size: 1.15rem;
   color: #e6edf3;
 }
 
@@ -134,7 +188,7 @@ html {
 .psc-tagline {
   margin: 0 0 6px 0;
   color: #8b949e;
-  font-size: 0.78rem;        /* compact */
+  font-size: 0.78rem;
 }
 
 /* Badges */
@@ -148,15 +202,15 @@ html {
   background: #161b22;
   border: 1px solid #30363d;
   border-radius: 999px;
-  padding: 2px 6px;          /* compact */
-  font-size: 0.65rem;        /* compact */
+  padding: 2px 6px;
+  font-size: 0.65rem;
   color: #c9d1d9;
 }
 
 /* Section label */
 .psc-body h2 {
   margin: 4px 0;
-  font-size: 0.75rem;        /* compact */
+  font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #8b949e;
@@ -173,31 +227,9 @@ html {
 }
 .psc-body a {
   color: #58a6ff;
-  font-size: 0.8rem;         /* compact */
+  font-size: 0.8rem;
   text-decoration: none;
 }
 .psc-body a:hover {
   text-decoration: underline;
-}
-
-/* shrink-on-scroll */
-.project-summary-card.shrink {
-  padding: 8px 12px;
-  transform: scale(0.95);
-  opacity: 0.9;
-}
-
-/* subtle fade-out behavior */
-.project-summary-card .psc-body,
-.project-summary-card .psc-badges,
-.project-summary-card .psc-tagline {
-  transition: opacity 0.25s ease;
-}
-.project-summary-card.subtle-collapse {
-  opacity: 0.85;
-}
-.project-summary-card.subtle-collapse .psc-body,
-.project-summary-card.subtle-collapse .psc-badges,
-.project-summary-card.subtle-collapse .psc-tagline {
-  opacity: 0.4;
 }

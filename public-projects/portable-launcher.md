@@ -5,7 +5,7 @@ title: Portable Launcher
 
 <link rel="stylesheet" href="/assets/style.css">
 
-<div class="project-summary-card">
+<div class="project-summary-card initial">
   <div class="psc-header">
     <h1>Portable Launcher</h1>
     <p class="psc-tagline">
@@ -122,26 +122,52 @@ Some integrations remain private depending on environment requirements.
 
 ---
 
-<script>
-document.addEventListener("scroll", () => {
-  const card = document.querySelector(".project-summary-card");
-  if (!card) return;
-  if (window.scrollY > 140) {
-    card.classList.add("shrink");
-  } else {
-    card.classList.remove("shrink");
-  }
-});
-</script>
+<!-- ========================================================= -->
+<!-- FINAL JAVASCRIPT: INITIAL → SIDEBAR → NAV-ACTIVE + EFFECTS -->
+<!-- ========================================================= -->
 
 <script>
 const card = document.querySelector(".project-summary-card");
 
-card.addEventListener("mouseleave", () => {
-  card.classList.add("subtle-collapse");
+// Start in initial mode
+card.classList.add("initial");
+
+// Scroll → switch to sidebar mode
+document.addEventListener("scroll", () => {
+  if (window.scrollY > 120) {
+    card.classList.remove("initial");
+    card.classList.remove("nav-active");
+    card.classList.add("sidebar");
+  }
 });
 
-card.addEventListener("mouseenter", () => {
-  card.classList.remove("subtle-collapse");
+// Click inside → nav mode
+card.addEventListener("click", (e) => {
+  if (e.target.tagName === "A" || e.target.closest(".psc-body")) {
+    card.classList.remove("initial");
+    card.classList.add("sidebar");
+    card.classList.add("nav-active");
+  }
+});
+
+// Click outside → collapse nav mode
+document.addEventListener("click", (e) => {
+  if (!card.contains(e.target)) {
+    card.classList.remove("nav-active");
+  }
+});
+
+// Peek animation when scrolling upward
+let lastScrollY = window.scrollY;
+
+document.addEventListener("scroll", () => {
+  const currentY = window.scrollY;
+
+  if (currentY < lastScrollY && card.classList.contains("sidebar")) {
+    card.classList.add("peek");
+    setTimeout(() => card.classList.remove("peek"), 300);
+  }
+
+  lastScrollY = currentY;
 });
 </script>
