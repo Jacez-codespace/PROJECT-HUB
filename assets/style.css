@@ -1,0 +1,41 @@
+/* Dark mode base */
+body {
+  background: #0d1117 !important;
+  color: #e6edf3 !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  color: #58a6ff !important;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Sidebar layout */
+nav {
+  border-right: 1px solid #30363d;
+  padding-right: 20px;
+  margin-right: 40px;
+}
+
+/* Project grid */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.project-card {
+  border: 1px solid #30363d;
+  padding: 16px;
+  border-radius: 8px;
+  background: #161b22;
+}
+.project-card:hover {
+  border-color: #58a6ff;
+}

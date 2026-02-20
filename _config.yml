@@ -1,11 +1,15 @@
 title: Russell’s Project Hub
-description: Central index of my engineering work — public repos, private summaries, and in‑progress systems.
+description: Engineering portfolio — AI, automation, AV systems, and operator‑grade tooling.
 theme: jekyll-theme-minimal
 
-# Optional logo (remove if not using)
 logo: /assets/profile.png
+show_downloads: false
 
-# Optional navigation (GitHub Pages will auto-render this)
+# Enable custom CSS
+plugins:
+  - jekyll-seo-tag
+
+# Navigation (sidebar + top nav)
 navigation:
   - title: Home
     url: /
@@ -13,5 +17,12 @@ navigation:
     url: /public-projects/noslarai.html
   - title: Private Projects
     url: /private-projects/av-controller.html
+  - title: Hire Me
+    url: /hire-me.html
 
-show_downloads: false
+# Custom colors
+colors:
+  background: "#0d1117"
+  text: "#e6edf3"
+  accent: "#58a6ff"
+  border: "#30363d"
