@@ -183,3 +183,25 @@ html {
   opacity: 0.9;
   transition: all 0.18s ease;
 }
+
+/* Subtle fade-out behavior when mouse leaves the summary card */
+.project-summary-card {
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.project-summary-card .psc-body,
+.project-summary-card .psc-badges,
+.project-summary-card .psc-tagline {
+  transition: opacity 0.25s ease;
+}
+
+/* Subtle collapsed state */
+.project-summary-card.subtle-collapse {
+  opacity: 0.85; /* keep card readable */
+}
+
+.project-summary-card.subtle-collapse .psc-body,
+.project-summary-card.subtle-collapse .psc-badges,
+.project-summary-card.subtle-collapse .psc-tagline {
+  opacity: 0.4; /* gentle fade, not invisible */
+}

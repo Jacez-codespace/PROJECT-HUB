@@ -133,3 +133,15 @@ document.addEventListener("scroll", () => {
   }
 });
 </script>
+
+<script>
+const card = document.querySelector(".project-summary-card");
+
+card.addEventListener("mouseleave", () => {
+  card.classList.add("subtle-collapse");
+});
+
+card.addEventListener("mouseenter", () => {
+  card.classList.remove("subtle-collapse");
+});
+</script>
