@@ -1,0 +1,17 @@
+title: Russell’s Project Hub
+description: Central index of my engineering work — public repos, private summaries, and in‑progress systems.
+theme: jekyll-theme-minimal
+
+# Optional logo (remove if not using)
+logo: /assets/profile.png
+
+# Optional navigation (GitHub Pages will auto-render this)
+navigation:
+  - title: Home
+    url: /
+  - title: Public Projects
+    url: /public-projects/noslarai.html
+  - title: Private Projects
+    url: /private-projects/av-controller.html
+
+show_downloads: false
