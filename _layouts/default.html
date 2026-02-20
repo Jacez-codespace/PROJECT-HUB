@@ -3,27 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <title>{{ page.title }} | {{ site.title }}</title>
-
-  <!-- Load your custom CSS -->
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
-
-  <!-- SEO tags -->
-  {% seo %}
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 
 <body>
 
-  <!-- Navigation -->
   <nav class="nav-bar">
-    <a href="{{ '/' | relative_url }}">Home</a>
-    <a href="{{ '/projects.html' | relative_url }}">Projects</a>
-    <a href="{{ '/hire-me.html' | relative_url }}">Hire Me</a>
+    {% for item in site.nav %}
+      <a href="{{ item.link | relative_url }}">{{ item.name }}</a>
+    {% endfor %}
   </nav>
 
-  <!-- Page content with transitions -->
-  <main class="content page-transition">
+  <main class="content">
     {{ content }}
   </main>
+
+  <footer class="footer">
+    <p>Built with ❤️ by Russell — AI/Automation Engineer</p>
+  </footer>
 
 </body>
 </html>

@@ -1,17 +1,28 @@
-title: Russell’s Project Hub
-description: Engineering portfolio — AI, automation, AV systems, and operator‑grade tooling.
-theme: jekyll-theme-minimal
+title: "Russell Gomez — Engineering Portfolio"
+description: "AI/Automation Engineer • AV Systems • Workflow Architect"
+baseurl: ""
+url: "https://YOUR_GITHUB_USERNAME.github.io"
 
-logo: /assets/profile.png
-show_downloads: false
+markdown: kramdown
+theme: minima
 
-navigation:
-  - title: Home
-    url: /
-  - title: Projects
-    url: /projects.html
-  - title: Hire Me
-    url: /hire-me.html
+# Navigation links
+nav:
+  - name: "Home"
+    link: "/"
+  - name: "Projects"
+    link: "/projects.html"
+  - name: "Hire Me"
+    link: "/hire-me.html"
+  - name: "Resume"
+    link: "/resume.html"
 
-plugins:
-  - jekyll-seo-tag
+# Include folders
+include:
+  - public-projects
+  - private-projects
+  - assets
+
+# Markdown options
+kramdown:
+  input: GFM
