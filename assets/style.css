@@ -107,13 +107,14 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Project Summary Card */
+/* Project Summary Card (Unified + Compact) */
 .project-summary-card {
   background: #0d1117;
   border: 1px solid #30363d;
-  border-radius: 12px;
-  padding: 20px 22px;
-  margin-bottom: 32px;
+  border-radius: 10px;
+  padding: 10px 14px;        /* compact padding */
+  margin: 0 auto 24px;       /* centered + compact spacing */
+  max-width: 520px;          /* prevents full-width stretching */
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
   position: sticky;
   top: 20px;
@@ -123,42 +124,47 @@ html {
   transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
+/* Title */
 .psc-header h1 {
-  margin: 0 0 6px 0;
-  font-size: 1.6rem;
+  margin: 0 0 4px 0;
+  font-size: 1.15rem;        /* compact */
   color: #e6edf3;
 }
 
+/* Tagline */
 .psc-tagline {
-  margin: 0 0 10px 0;
+  margin: 0 0 6px 0;
   color: #8b949e;
-  font-size: 0.95rem;
+  font-size: 0.78rem;        /* compact */
 }
 
+/* Badges */
 .psc-badges {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 
 .psc-badges span {
   background: #161b22;
   border: 1px solid #30363d;
   border-radius: 999px;
-  padding: 4px 10px;
-  font-size: 0.75rem;
+  padding: 2px 6px;          /* compact */
+  font-size: 0.65rem;        /* compact */
   color: #c9d1d9;
 }
 
+/* Section label */
 .psc-body h2 {
-  margin: 6px 0 8px 0;
-  font-size: 0.95rem;
+  margin: 4px 0;
+  font-size: 0.75rem;        /* compact */
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #8b949e;
 }
 
+/* Links */
 .psc-body ul {
   list-style: none;
   padding: 0;
@@ -166,12 +172,12 @@ html {
 }
 
 .psc-body li {
-  margin: 4px 0;
+  margin: 3px 0;
 }
 
 .psc-body a {
   color: #58a6ff;
-  font-size: 0.95rem;
+  font-size: 0.8rem;         /* compact */
   text-decoration: none;
 }
 
@@ -181,8 +187,8 @@ html {
 
 /* shrink-on-scroll */
 .project-summary-card.shrink {
-  padding: 12px 16px;
-  transform: scale(0.97);
+  padding: 8px 12px;
+  transform: scale(0.95);
   opacity: 0.9;
 }
 
