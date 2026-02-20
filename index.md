@@ -3,29 +3,109 @@ layout: default
 title: Home
 ---
 
-# Engineering Automation Toolkit
+<div class="hero fade-in">
+  <h1>Engineering Automation Toolkit</h1>
+  <h3>Portable, Operator‑Grade Systems for Real‑World Workflows</h3>
+  <p>
+    A unified automation ecosystem designed for creators, technicians, analysts, and organizations
+    that need predictable, repeatable workflows — anywhere.
+  </p>
+</div>
 
-Welcome to my unified automation ecosystem — a portable, operator‑grade toolkit designed for creators, technicians, analysts, and organizations that need predictable, repeatable workflows.
+---
 
-This platform adapts to different industries, from streaming studios to medical labs to field operations.
+# What I Build
+A modular, portable engineering toolkit that adapts to different environments:
 
-## Who This Helps
+- Automation pipelines  
+- Dataset processing tools  
+- Routing & AV diagnostics  
+- Portable field kits  
+- Operator‑grade workflow systems  
+
+---
+
+# Why This Toolkit Exists
+Modern workflows break down when:
+
+- tools aren’t consistent  
+- environments change  
+- devices fail  
+- teams rotate  
+- work happens in the field  
+
+This toolkit solves that by providing:
+
+- predictable execution  
+- portable deployment  
+- unified interfaces  
+- workflow standardization  
+- diagnostics before failure  
+
+---
+
+# Who This Helps
 Explore how the toolkit supports different environments:
 
-- [Streaming & Content Creation](/industries/streaming/)
-- [Medical & Clinical Workflows](/industries/medical/)
-- [Nature & Field Research](/industries/nature/)
-- [Religious & Community Organizations](/industries/religious/)
-- [Business & Operations](/industries/business/)
-- [Education & Training](/industries/education/)
+<div class="project-grid">
+  <a class="project-card" href="/industries/streaming/">
+    <h3>🎥 Streaming & Content Creation</h3>
+    <p>Scene prep, routing, diagnostics, and asset workflows.</p>
+  </a>
 
-## Featured Tools
-A few components from the engineering toolkit:
+  <a class="project-card" href="/industries/medical/">
+    <h3>🧪 Medical & Clinical Workflows</h3>
+    <p>Dataset prep, device validation, and workflow standardization.</p>
+  </a>
 
-- [Portable Launcher](/toolkit/portable-launcher/)
-- [Dataset Automation Suite](/toolkit/dataset-suite/)
-- [Routing & AV Tools](/toolkit/routing-tools/)
-- [Diagnostics & Health Checks](/toolkit/diagnostics/)
+  <a class="project-card" href="/industries/nature/">
+    <h3>🌿 Nature & Field Research</h3>
+    <p>Offline kits, sensor routing, and field‑ready automation.</p>
+  </a>
 
-## Hire Me
-If you want this system installed, customized, or deployed for your workflow, visit the [Hire Me](/hire-me.html) page.
+  <a class="project-card" href="/industries/religious/">
+    <h3>⛪ Religious & Community Organizations</h3>
+    <p>AV routing, volunteer‑friendly workflows, and portable kits.</p>
+  </a>
+
+  <a class="project-card" href="/industries/business/">
+    <h3>📊 Business & Operations</h3>
+    <p>Process automation, diagnostics, and portable workstations.</p>
+  </a>
+
+  <a class="project-card" href="/industries/education/">
+    <h3>📚 Education & Training</h3>
+    <p>Classroom AV, training automation, and teaching kits.</p>
+  </a>
+</div>
+
+---
+
+# Featured Tools
+<div class="project-grid">
+  <a class="project-card" href="/toolkit/portable-launcher/">
+    <h3>Portable Launcher</h3>
+    <p>Unified interface for tools, diagnostics, and routing tests.</p>
+  </a>
+
+  <a class="project-card" href="/toolkit/dataset-suite/">
+    <h3>Dataset Automation Suite</h3>
+    <p>Tools for shaping, merging, and validating datasets.</p>
+  </a>
+
+  <a class="project-card" href="/toolkit/routing-tools/">
+    <h3>Routing & AV Tools</h3>
+    <p>Signal path checks, device mapping, and routing validation.</p>
+  </a>
+
+  <a class="project-card" href="/toolkit/diagnostics/">
+    <h3>Diagnostics & Health Checks</h3>
+    <p>Environment readiness and dependency validation.</p>
+  </a>
+</div>
+
+---
+
+# Hire Me
+If you want this system installed, customized, or deployed for your workflow, visit the  
+👉 [Hire Me](/hire-me.html) page.
