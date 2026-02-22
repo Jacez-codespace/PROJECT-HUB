@@ -1,4 +1,7 @@
-/* Base layout */
+/* ------------------------------------------------------ */
+/* BASE LAYOUT */
+/* ------------------------------------------------------ */
+
 body {
   background: #0d1117 !important;
   color: #e6edf3 !important;
@@ -8,7 +11,14 @@ body {
   padding: 0 20px 60px 20px;
 }
 
-/* Hero section */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ------------------------------------------------------ */
+/* HERO SECTION */
+/* ------------------------------------------------------ */
+
 .hero {
   text-align: center;
   margin-top: 60px;
@@ -29,12 +39,18 @@ body {
   color: #c9d1d9;
 }
 
-/* Section spacing */
+/* ------------------------------------------------------ */
+/* SECTION SPACING */
+/* ------------------------------------------------------ */
+
 .section {
   margin-top: 40px;
 }
 
-/* Fade-in animations */
+/* ------------------------------------------------------ */
+/* FADE-IN ANIMATIONS */
+/* ------------------------------------------------------ */
+
 .fade-in {
   opacity: 0;
   animation: fadeIn 1.2s ease forwards;
@@ -49,7 +65,10 @@ body {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* Project grid */
+/* ------------------------------------------------------ */
+/* PROJECT GRID */
+/* ------------------------------------------------------ */
+
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -68,7 +87,10 @@ body {
   transform: translateY(-4px);
 }
 
-/* Footer */
+/* ------------------------------------------------------ */
+/* FOOTER */
+/* ------------------------------------------------------ */
+
 .footer {
   margin-top: 60px;
   padding-top: 20px;
@@ -77,7 +99,10 @@ body {
   color: #8b949e;
 }
 
-/* Navigation */
+/* ------------------------------------------------------ */
+/* NAVIGATION */
+/* ------------------------------------------------------ */
+
 .nav-bar {
   display: flex;
   gap: 20px;
@@ -98,13 +123,30 @@ body {
   margin: 0 auto;
 }
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
+/* ------------------------------------------------------ */
+/* HOMEPAGE LANE LINKS */
+/* ------------------------------------------------------ */
+
+#manual a {
+  display: block;
+  margin: 10px auto;
+  padding: 12px 20px;
+  width: 220px;
+  background: #161b22;
+  color: #58a6ff;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+#manual a:hover {
+  background: #1f2630;
+  border-color: #58a6ff;
 }
 
 /* ------------------------------------------------------ */
-/* PROJECT SUMMARY CARD — CLEAN, UNIFIED, MULTI-MODE */
+/* PROJECT SUMMARY CARD — MULTI-MODE */
 /* ------------------------------------------------------ */
 
 .project-summary-card {
@@ -121,7 +163,7 @@ html {
   transition: all 0.25s ease;
 }
 
-/* INITIAL full-size card (first load) */
+/* INITIAL full-size card */
 .project-summary-card.initial {
   max-width: 900px;
   padding: 22px 26px;
@@ -234,10 +276,6 @@ html {
 .psc-body a:hover {
   color: #9cd2ff;
 }
-
-/* ========================================================= */
-/* NEW FEATURES: ACTIVE SECTION, RETURN BUTTON, ETC.         */
-/* ========================================================= */
 
 /* Active section highlight */
 .project-summary-card a.active-section {

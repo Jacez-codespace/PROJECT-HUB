@@ -13,7 +13,7 @@ highlighter: rouge
 # Permalinks (clean URLs)
 permalink: pretty
 
-# Collections (you already use these)
+# Collections
 collections:
   industries:
     output: true
@@ -22,14 +22,14 @@ collections:
     output: true
     permalink: /toolkit/:name/
 
-# Defaults (optional but helpful)
+# Defaults
 defaults:
   - scope:
       path: ""
     values:
       layout: default
 
-# Exclude junk files from build
+# Exclude from build
 exclude:
   - README.md
   - Gemfile

@@ -16,4 +16,4 @@ title: Russell Gomez
   </div>
 </div>
 
-<script src="/auto-detect.js"></script>
+<script src="/assets/auto-detect.js"></script>
