@@ -5,6 +5,7 @@
 // 1. Only run on homepage
 const path = window.location.pathname;
 if (path !== "/" && path !== "/index.html") {
+  console.log("Auto-detect skipped (not homepage)");
   return;
 }
 
