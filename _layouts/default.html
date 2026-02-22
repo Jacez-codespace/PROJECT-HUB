@@ -30,7 +30,7 @@
   </footer>
 
   <!-- ========================================================= -->
-  <!-- PROJECT SUMMARY CARD LOGIC                                -->
+  <!-- PROJECT SUMMARY CARD LOGIC (Only runs if card exists)     -->
   <!-- ========================================================= -->
   <script>
   const card = document.querySelector(".project-summary-card");
@@ -43,8 +43,7 @@
     /* SIDEBAR MODE ON SCROLL */
     document.addEventListener("scroll", () => {
       if (window.scrollY > 120) {
-        card.classList.remove("initial");
-        card.classList.remove("nav-active");
+        card.classList.remove("initial", "nav-active");
         card.classList.add("sidebar");
       }
     });
@@ -53,8 +52,7 @@
     card.addEventListener("click", (e) => {
       if (e.target.tagName === "A" || e.target.closest(".psc-body")) {
         card.classList.remove("initial");
-        card.classList.add("sidebar");
-        card.classList.add("nav-active");
+        card.classList.add("sidebar", "nav-active");
       }
     });
 
@@ -86,11 +84,9 @@
         const id = entry.target.getAttribute("id");
         const link = card.querySelector(`a[href="#${id}"]`);
         if (link) {
-          if (entry.isIntersecting) {
-            link.classList.add("active-section");
-          } else {
-            link.classList.remove("active-section");
-          }
+          entry.isIntersecting
+            ? link.classList.add("active-section")
+            : link.classList.remove("active-section");
         }
       });
     }, { threshold: 0.4 });
@@ -120,18 +116,16 @@
     });
 
     document.addEventListener("scroll", () => {
-      if (window.scrollY > 300) {
-        topBtn.classList.add("visible");
-      } else {
-        topBtn.classList.remove("visible");
-      }
+      window.scrollY > 300
+        ? topBtn.classList.add("visible")
+        : topBtn.classList.remove("visible");
     });
 
   }
   </script>
 
   <!-- ========================================================= -->
-  <!-- AUTO-DETECT ROUTER (HOMEPAGE ONLY)                        -->
+  <!-- AUTO-DETECT ROUTER (Homepage Only)                        -->
   <!-- ========================================================= -->
   <script src="/assets/auto-detect.js"></script>
 

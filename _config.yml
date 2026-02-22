@@ -3,11 +3,17 @@ description: "AI/ML, automation, and AV systems — modular tools, real workflow
 url: "https://jacez-codespace.github.io"
 baseurl: ""
 
+# Theme (still required for minima assets unless you remove it)
 theme: minima
+
+# Markdown engine (kept for safety, even though you’re HTML‑first)
 markdown: kramdown
 highlighter: rouge
+
+# Pretty URLs
 permalink: pretty
 
+# Collections (Industries + Toolkit)
 collections:
   industries:
     output: true
@@ -16,15 +22,18 @@ collections:
     output: true
     permalink: /toolkit/:name/
 
+# Include lanes folder so Jekyll builds it
 include:
   - lanes
 
+# Default layout for content pages
 defaults:
   - scope:
       path: ""
     values:
       layout: default
 
+# Files to ignore
 exclude:
   - README.md
   - Gemfile

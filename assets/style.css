@@ -1,6 +1,10 @@
 /* ------------------------------------------------------ */
-/* BASE LAYOUT */
+/* BASE LAYOUT (Global) */
 /* ------------------------------------------------------ */
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   background: #0d1117 !important;
@@ -9,10 +13,6 @@ body {
   line-height: 1.6;
   margin: 0;
   padding: 0 20px 60px 20px;
-}
-
-html {
-  scroll-behavior: smooth;
 }
 
 /* ------------------------------------------------------ */
@@ -146,7 +146,7 @@ html {
 }
 
 /* ------------------------------------------------------ */
-/* PROJECT SUMMARY CARD — MULTI-MODE */
+/* PROJECT SUMMARY CARD (Industries Only) */
 /* ------------------------------------------------------ */
 
 .project-summary-card {
