@@ -40,7 +40,7 @@ Professional overview, contact information, and curated project summaries.
 Python‑powered prompt for loading tools, gym logs, and worker scripts.  
 Supports commands like:
 
-load gym
+load gym <br >
 run worker
 
 
