@@ -11,23 +11,25 @@ Houston, TX • Open to roles in AI, automation, and technical operations.
 ---
 
 <style>
-/* Light helper for spacing on small screens */
-.matrix-block {
-  margin-top: 1.25rem;
-}
+.matrix-block { margin-top: 1.25rem; }
+.role-card { margin-bottom: 12px; }
 </style>
 
 <div class="matrix-block">
 
-<!-- ORANGE: WORKER SCHEDULE CALL PHRASE -->
+<!-- ORANGE: AI PROMPT -->
 <details>
   <summary style="background:#ff8c42; padding:12px; border-radius:6px; color:#ffffff; font-weight:bold;">
-    🔥 pull up worker_schedule.py
+    🤖 AI Prompt
   </summary>
 
   <div style="padding:15px;">
 
-  <p><strong>Output:</strong></p>
+  <p><strong>prompt:</strong> whats up!</p>
+
+  <p><strong>example input:</strong> pull up day 1 week 1</p>
+
+  <p><strong>your input:</strong></p>
 
   <pre style="
     background:#f4f4f4;
@@ -36,31 +38,22 @@ Houston, TX • Open to roles in AI, automation, and technical operations.
     white-space:pre-wrap;
     font-size:0.9rem;
   ">
-WEEK 1 / DAY 1 — PUSH (calisthenics)
-
-MAIN WORK
-1. Push-Ups — 3×10–15
-2. Incline Push-Ups — 3×12–15
-3. Decline Push-Ups — 3×8–12
-4. Pike Shoulder Press — 3×8–12
-
-ACCESSORIES
-5. Bench Dips — 3×10–15
-6. Wall-Lean Raises — 3×12–15/side
-
-CONDITIONING
-• 10–12 min brisk walk
-
-MEALS
-• Protein + carbs
-• Lean protein + veggies
-• Post-workout carbs
+(paste your command here)
   </pre>
 
-  <p style="font-size:0.85rem; opacity:0.7;">
-    Copy or save this text.  
-    This matches the output of your Python scheduler.
-  </p>
+  <p><strong>output:</strong></p>
+
+  <pre style="
+    background:#f4f4f4;
+    padding:12px;
+    border-radius:6px;
+    white-space:pre-wrap;
+    font-size:0.9rem;
+  ">
+(info generated will appear here)
+  </pre>
+
+  <p><strong>end?</strong> y/n</p>
 
   </div>
 </details>
@@ -69,54 +62,49 @@ MEALS
 
 <div class="matrix-block">
 
-<!-- PURPLE MATRIX -->
-<details>
-  <summary style="background:#7a4fff; padding:12px; border-radius:6px; color:#ffffff; font-weight:bold;">
-    🟣 Who are you to Russell?
+<!-- ROLE CARD MATRIX -->
+
+<!-- HIRING MANAGER -->
+<details class="role-card">
+  <summary style="background:#7a4fff; padding:12px; border-radius:6px; color:white; font-weight:bold;">
+    👔 Hiring Manager
   </summary>
-
   <div style="padding:15px;">
+    <p><strong>Email:</strong> your-email</p>
+    <p><strong>Phone:</strong> your-number</p>
+    <p><strong>Location:</strong> Houston, TX</p>
+    <p>I build modular AI, automation, and AV systems designed for clarity, reliability, and real-world workflows.</p>
+  </div>
+</details>
 
-  <details>
-    <summary><strong>👔 Hiring Manager / Recruiter</strong></summary>
+<!-- PROGRAMMER -->
+<details class="role-card">
+  <summary style="background:#4f7aff; padding:12px; border-radius:6px; color:white; font-weight:bold;">
+    💻 Programmer
+  </summary>
+  <div style="padding:15px;">
+    <p>You’ll probably want the AI Prompt above.</p>
+    <p>I keep my tools small, composable, and text-driven.</p>
+  </div>
+</details>
 
-  **Email:** your-email  
-  **Phone:** your-number  
-  **Location:** Houston, TX  
+<!-- FRIEND -->
+<details class="role-card">
+  <summary style="background:#4fff7a; padding:12px; border-radius:6px; color:black; font-weight:bold;">
+    👋 Friend
+  </summary>
+  <div style="padding:15px;">
+    <p>Hey! This page is mostly for work, but you’re welcome to explore.</p>
+  </div>
+</details>
 
-  👉 View my projects  
-  👉 View my toolkit  
-  👉 View my hire-me page
-
-  </details>
-
-  <details>
-    <summary><strong>💻 Programmer / Engineer</strong></summary>
-
-  You’ll probably want the orange section above.  
-  I keep my tools small, composable, and text-driven.
-
-  👉 Scripts  
-  👉 Systems  
-  👉 Tools
-
-  </details>
-
-  <details>
-    <summary><strong>👋 Friend</strong></summary>
-  Hey! This page is mostly for work, but you’re welcome to explore.
-  </details>
-
-  <details>
-    <summary><strong>🏡 Family</strong></summary>
-  Hi! Hope you’re doing well.
-  </details>
-
-  <details>
-    <summary><strong>🌎 New Visitor</strong></summary>
-  Choose your language: English • Español (coming soon)
-  </details>
-
+<!-- FAMILY -->
+<details class="role-card">
+  <summary style="background:#ff7ae6; padding:12px; border-radius:6px; color:black; font-weight:bold;">
+    🏡 Family
+  </summary>
+  <div style="padding:15px;">
+    <p>Hi! Hope you’re doing well.</p>
   </div>
 </details>
 
