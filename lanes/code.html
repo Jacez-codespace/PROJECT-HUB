@@ -1,0 +1,34 @@
+---
+layout: default
+title: Developer Lane
+---
+
+<h1>Developer Lane</h1>
+<p>Python prompt + tools</p>
+
+<input id="cmd" placeholder="Type a command…" style="width:80%; padding:10px;">
+<pre id="out"></pre>
+
+<script>
+async function runCommand(cmd) {
+  if (cmd.startsWith("load gym")) {
+    const txt = await fetch("/python/gym.txt").then(r => r.text());
+    return txt;
+  }
+
+  if (cmd.startsWith("run worker")) {
+    const py = await fetch("/python/worker_schedule.py").then(r => r.text());
+    return py;
+  }
+
+  return "Unknown command.";
+}
+
+document.getElementById("cmd").addEventListener("keydown", async e => {
+  if (e.key === "Enter") {
+    const cmd = e.target.value;
+    const result = await runCommand(cmd);
+    document.getElementById("out").textContent = result;
+  }
+});
+</script>

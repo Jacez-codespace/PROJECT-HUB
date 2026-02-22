@@ -1,0 +1,17 @@
+---
+layout: default
+title: Gym Lane
+---
+
+<h1>Gym Tools</h1>
+<p>Private lane for Russell only.</p>
+
+<button onclick="loadGym()">Load gym.txt</button>
+<pre id="gym"></pre>
+
+<script>
+async function loadGym() {
+  const txt = await fetch("/python/gym.txt").then(r => r.text());
+  document.getElementById("gym").textContent = txt;
+}
+</script>
