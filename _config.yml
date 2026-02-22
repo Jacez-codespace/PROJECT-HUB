@@ -1,19 +1,13 @@
 title: "Russell’s Project Hub"
 description: "AI/ML, automation, and AV systems — modular tools, real workflows, and operator‑grade engineering."
 url: "https://jacez-codespace.github.io"
-baseurl: ""   # keep empty for user.github.io root
+baseurl: ""
 
-# Theme
 theme: minima
-
-# Markdown + Code Rendering
 markdown: kramdown
 highlighter: rouge
-
-# Permalinks (clean URLs)
 permalink: pretty
 
-# Collections
 collections:
   industries:
     output: true
@@ -22,14 +16,15 @@ collections:
     output: true
     permalink: /toolkit/:name/
 
-# Defaults
+include:
+  - lanes
+
 defaults:
   - scope:
       path: ""
     values:
       layout: default
 
-# Exclude from build
 exclude:
   - README.md
   - Gemfile
