@@ -1,11 +1,19 @@
-title: "Russell Gomez — Engineering Toolkit"
-description: "AI Automation, Portable Tooling, and Operator-Grade Engineering Systems"
-baseurl: ""
+title: "Russell’s Project Hub"
+description: "AI/ML, automation, and AV systems — modular tools, real workflows, and operator‑grade engineering."
 url: "https://jacez-codespace.github.io"
+baseurl: ""   # keep empty for user.github.io root
 
+# Theme
+theme: minima
+
+# Markdown + Code Rendering
 markdown: kramdown
-theme: null
+highlighter: rouge
 
+# Permalinks (clean URLs)
+permalink: pretty
+
+# Collections (you already use these)
 collections:
   industries:
     output: true
@@ -14,15 +22,17 @@ collections:
     output: true
     permalink: /toolkit/:name/
 
+# Defaults (optional but helpful)
 defaults:
   - scope:
       path: ""
-      type: industries
     values:
       layout: default
 
-  - scope:
-      path: ""
-      type: toolkit
-    values:
-      layout: default
+# Exclude junk files from build
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - scripts
