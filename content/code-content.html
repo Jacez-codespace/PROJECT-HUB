@@ -1,0 +1,27 @@
+<h1>Developer Lane</h1>
+<p>Python prompt + tools</p>
+
+<input id="cmd" placeholder="Type a command…" style="width:80%; padding:10px;">
+<pre id="out"></pre>
+
+<script>
+async function runCommand(cmd) {
+  if (cmd.startsWith("load gym")) {
+    return fetch("/python/gym.txt").then(r => r.text());
+  }
+
+  if (cmd.startsWith("run worker")) {
+    return fetch("/python/worker_schedule.py").then(r => r.text());
+  }
+
+  return "Unknown command.";
+}
+
+document.getElementById("cmd").addEventListener("keydown", async (e) => {
+  if (e.key === "Enter") {
+    const cmd = e.target.value.trim();
+    const result = await runCommand(cmd);
+    document.getElementById("out").textContent = result;
+  }
+});
+</script>

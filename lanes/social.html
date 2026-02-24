@@ -1,7 +1,27 @@
----
-layout: default
-title: Social Lane
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Lane</title>
 
-<h1>Hey!</h1>
-<p>You made it. Let me know where you're headed and I’ll guide you.</p>
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
+
+<body class="preload">
+
+  <!-- Layout container -->
+  <div class="content fade-in">
+    <div id="page-content"></div>
+  </div>
+
+  <!-- Layout loader -->
+  <script type="module">
+    import { applyLayout } from "/assets/js/layout-loader.js";
+    applyLayout("/content/social-content.html");
+  </script>
+
+</body>
+</html>

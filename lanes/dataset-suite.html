@@ -1,20 +1,27 @@
----
-layout: default
-title: Dataset Automation Suite
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dataset Automation Suite</title>
 
-<h1>Dataset Automation Suite</h1>
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
 
-<p>Tools for shaping, merging, validating, and preparing datasets for automation workflows.</p>
+<body class="preload">
 
-<h2>Features</h2>
-<ul>
-  <li>Dataset merging</li>
-  <li>Balancing</li>
-  <li>Validation</li>
-  <li>Structure checks</li>
-  <li>Portable execution</li>
-</ul>
+  <!-- Layout container -->
+  <div class="content fade-in">
+    <div id="page-content"></div>
+  </div>
 
-<h2>Status</h2>
-<p>Public components available.</p>
+  <!-- Layout loader -->
+  <script type="module">
+    import { applyLayout } from "/assets/js/layout-loader.js";
+    applyLayout("/content/dataset-suite-content.html");
+  </script>
+
+</body>
+</html>

@@ -1,44 +1,27 @@
----
-layout: default
-title: Services & Deployment
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Services & Deployment</title>
 
-<h1>Services & Deployment Options</h1>
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
 
-<p>I design, build, and deploy automation systems tailored to your workflow.</p>
+<body class="preload">
 
-<h2>Services</h2>
-<ul>
-  <li>Custom automation pipelines</li>
-  <li>Dataset processing systems</li>
-  <li>AV routing & diagnostics</li>
-  <li>Portable field kits</li>
-  <li>Workflow standardization</li>
-  <li>Multi‑device deployment</li>
-</ul>
+  <!-- Layout container -->
+  <div class="content fade-in">
+    <div id="page-content"></div>
+  </div>
 
-<h2>Deployment Models</h2>
+  <!-- Layout loader -->
+  <script type="module">
+    import { applyLayout } from "/assets/js/layout-loader.js";
+    applyLayout("/content/services-content.html");
+  </script>
 
-<h3>Local Install</h3>
-<p>Installed directly on your workstation or studio PC.</p>
-
-<h3>Portable Kit</h3>
-<p>Delivered on a USB or SSD with everything pre‑configured.</p>
-
-<h3>Multi‑Device Sync</h3>
-<p>Shared configuration across multiple machines.</p>
-
-<h3>Field‑Ready Offline Kit</h3>
-<p>Designed for remote or outdoor environments.</p>
-
-<h2>Industries Supported</h2>
-<ul>
-  <li>Streaming</li>
-  <li>Medical</li>
-  <li>Nature research</li>
-  <li>Religious organizations</li>
-  <li>Business operations</li>
-  <li>Education</li>
-</ul>
-
-<p>If you want a custom deployment, visit the <a href="/hire-me.html">Hire Me</a> page.</p>
+</body>
+</html>

@@ -1,16 +1,52 @@
----
-layout: default
-title: Russell Gomez
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Russell Gomez — Engineering Toolkit</title>
 
-<h1>Welcome</h1>
-<p>Routing you to the correct lane...</p>
+  <!-- Load global + homepage CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/home.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
 
-<div id="manual" class="lane-selector">
-  <p>If auto-detection fails, choose your lane:</p>
+<body>
 
-  <a class="lane-btn" href="/lanes/hire.html">Hiring Manager</a>
-  <a class="lane-btn" href="/lanes/code.html">Programmer</a>
-  <a class="lane-btn" href="/lanes/social.html">Friend / Family</a>
-  <a class="lane-btn" href="/lanes/gym.html">Me Only</a>
-</div>
+  <!-- HOMEPAGE HERO -->
+  <div class="home-hero fade-in">
+    <h1>Hey, I’m Russell.</h1>
+    <p>I build automation systems, portable toolkits, and operator‑grade workflows.</p>
+    <p>What do you want to check out today?</p>
+  </div>
+
+  <!-- HOMEPAGE BUTTONS -->
+  <div id="home-container">
+    <div id="main-options" class="prompt-grid visible">
+      <button onclick="location.href='/lanes/projects.html'">Show me your projects</button>
+      <button onclick="location.href='/lanes/gym.html'">What’s your gym schedule?</button>
+      <button onclick="location.href='/lanes/code.html'">Take me to the developer lane</button>
+      <button onclick="location.href='/lanes/hire.html'">How do I hire you?</button>
+      <a id="more-toggle">More options…</a>
+    </div>
+
+    <div id="expanded-options" class="expanded-options hidden">
+      <h3>Explore more areas</h3>
+      <div class="expanded-grid">
+        <button onclick="location.href='/lanes/toolkit.html'">Toolkit Overview</button>
+        <button onclick="location.href='/lanes/services.html'">Services & Deployment</button>
+        <button onclick="location.href='/lanes/streaming.html'">Streaming Automation</button>
+        <button onclick="location.href='/lanes/business.html'">Business Ops</button>
+        <button onclick="location.href='/lanes/education.html'">Education Lane</button>
+        <button onclick="location.href='/lanes/nature.html'">Nature Research</button>
+        <button onclick="location.href='/lanes/religious.html'">Religious & Community</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Modules -->
+  <script type="module" src="/assets/js/layout-router.js"></script>
+  <script type="module" src="/assets/js/layout-home.js"></script>
+
+</body>
+</html>

@@ -1,21 +1,27 @@
----
-layout: default
-title: Portable Launcher
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portable Launcher</title>
 
-<h1>Portable Launcher</h1>
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
 
-<p>A unified command‑line interface for running tools, diagnostics, dataset utilities, and routing tests in portable environments.</p>
+<body class="preload">
 
-<h2>Features</h2>
-<ul>
-  <li>Unified menu system</li>
-  <li>Dataset utilities</li>
-  <li>Routing &amp; AV tools</li>
-  <li>Environment sync</li>
-  <li>Health checks</li>
-  <li>Portable execution</li>
-</ul>
+  <!-- Layout container -->
+  <div class="content fade-in">
+    <div id="page-content"></div>
+  </div>
 
-<h2>Status</h2>
-<p>Part of the public engineering toolkit.</p>
+  <!-- Layout loader -->
+  <script type="module">
+    import { applyLayout } from "/assets/js/layout-loader.js";
+    applyLayout("/content/portable-launcher-content.html");
+  </script>
+
+</body>
+</html>

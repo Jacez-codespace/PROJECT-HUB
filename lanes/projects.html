@@ -1,16 +1,27 @@
----
-layout: default
-title: Projects
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects</title>
 
-<h1>Projects</h1>
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
 
-<p>A curated set of engineering tools, automation systems, and operator‑grade utilities.</p>
+<body class="preload">
 
-<h2>Toolkit Components</h2>
-<ul>
-  <li><a href="/toolkit/portable-launcher/">Portable Launcher</a></li>
-  <li><a href="/toolkit/dataset-suite/">Dataset Automation Suite</a></li>
-  <li><a href="/toolkit/routing-tools/">Routing Tools</a></li>
-  <li><a href="/toolkit/diagnostics/">Diagnostics</a></li>
-</ul>
+  <!-- Layout container -->
+  <div class="content">
+    <div id="page-content"></div>
+  </div>
+
+  <!-- Layout loader -->
+  <script type="module">
+    import { applyLayout } from "/assets/js/layout-loader.js";
+    applyLayout("/content/projects-content.html");
+  </script>
+
+</body>
+</html>

@@ -1,22 +1,27 @@
----
-layout: default
-title: Gym Lane
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gym Lane</title>
 
-<h1>Gym Tools</h1>
-<p>Private lane for Russell only.</p>
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
 
-<button onclick="loadGym()">Load gym.txt</button>
-<pre id="gym"></pre>
+<body class="preload">
 
-<script>
-async function loadGym() {
-  try {
-    const response = await fetch("/python/gym.txt");
-    const text = await response.text();
-    document.getElementById("gym").textContent = text;
-  } catch (err) {
-    document.getElementById("gym").textContent = "Error loading gym.txt";
-  }
-}
-</script>
+  <!-- Layout container -->
+  <div class="content fade-in">
+    <div id="page-content"></div>
+  </div>
+
+  <!-- Layout loader -->
+  <script type="module">
+    import { applyLayout } from "/assets/js/layout-loader.js";
+    applyLayout("/content/gym-content.html");
+  </script>
+
+</body>
+</html>

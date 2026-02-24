@@ -1,32 +1,27 @@
----
-layout: default
-title: Developer Lane
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Developer Lane</title>
 
-<h1>Developer Lane</h1>
-<p>Python prompt + tools</p>
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
 
-<input id="cmd" placeholder="Type a command…" style="width:80%; padding:10px;">
-<pre id="out"></pre>
+<body class="preload">
 
-<script>
-async function runCommand(cmd) {
-  if (cmd.startsWith("load gym")) {
-    return fetch("/python/gym.txt").then(r => r.text());
-  }
+  <!-- Layout container -->
+  <div class="content fade-in">
+    <div id="page-content"></div>
+  </div>
 
-  if (cmd.startsWith("run worker")) {
-    return fetch("/python/worker_schedule.py").then(r => r.text());
-  }
+  <!-- Layout loader -->
+  <script type="module">
+    import { applyLayout } from "/assets/js/layout-loader.js";
+    applyLayout("/content/code-content.html");
+  </script>
 
-  return "Unknown command.";
-}
-
-document.getElementById("cmd").addEventListener("keydown", async (e) => {
-  if (e.key === "Enter") {
-    const cmd = e.target.value.trim();
-    const result = await runCommand(cmd);
-    document.getElementById("out").textContent = result;
-  }
-});
-</script>
+</body>
+</html>

@@ -1,33 +1,27 @@
----
-layout: default
-title: Toolkit Overview
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Toolkit & Utilities</title>
 
-<h1>Engineering Toolkit Overview</h1>
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
 
-<p>A modular set of tools designed for portable, operator‑grade workflows.</p>
+<body class="preload">
 
-<h2>Components</h2>
-<ul>
-  <li><a href="/toolkit/portable-launcher/">Portable Launcher</a></li>
-  <li><a href="/toolkit/dataset-suite/">Dataset Automation Suite</a></li>
-  <li><a href="/toolkit/routing-tools/">Routing Tools</a></li>
-  <li><a href="/toolkit/diagnostics/">Diagnostics Suite</a></li>
-</ul>
+  <!-- Layout container -->
+  <div class="content fade-in">
+    <div id="page-content"></div>
+  </div>
 
-<h2>Philosophy</h2>
-<ul>
-  <li>Predictable execution</li>
-  <li>Portable deployment</li>
-  <li>Unified interfaces</li>
-  <li>Workflow standardization</li>
-  <li>Diagnostics before failure</li>
-</ul>
+  <!-- Layout loader -->
+  <script type="module">
+    import { applyLayout } from "/assets/js/layout-loader.js";
+    applyLayout("/content/toolkit-content.html");
+  </script>
 
-<h2>Deployment Options</h2>
-<ul>
-  <li>Local install</li>
-  <li>Portable USB kit</li>
-  <li>Multi‑device sync</li>
-  <li>Field‑ready offline kits</li>
-</ul>
+</body>
+</html>
